@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Instagram without Reels on Android | Direct (unofficial)</title>
+  <meta name="description" content="Keep your Instagram DMs, stories and follow requests. Lose Reels, the feed and Explore. A free, unofficial Android app: 1.4 MB APK, no analytics.">
+  <meta name="theme-color" content="#D92B6E">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Delete Instagram. Keep your people.">
+  <meta property="og:description" content="Delete the app, not your account. An unofficial Android app for your Instagram DMs, stories and follow requests. No Reels, no feed.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Direct",
+    "description": "An unofficial Android app for Instagram messages, stories and follow requests, without Reels, the feed or Explore. Not affiliated with Instagram or Meta.",
+    "operatingSystem": "Android 8.0 or newer",
+    "applicationCategory": "SocialNetworkingApplication",
+    "softwareVersion": "1.6.1",
+    "fileSize": "1.4 MB",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- The app's own icons, from app/src/main/res/drawable. -->
+<svg class="sprite" aria-hidden="true">
+  <symbol id="messages" viewBox="0 0 24 24"><path d="M6.01,4.61L18,4.61A2.29,2.29 0 0 1 20,8.04L13.94,18.67A2.22,2.22 0 0 1 9.85,18.11L8.42,12.37L4.42,8.56A2.29,2.29 0 0 1 6.01,4.61ZM8.42,12.37L14.99,8.54"/></symbol>
+  <symbol id="messages-on" viewBox="0 0 24 24"><path fill="currentColor" d="M6.01,4.61L18,4.61A2.29,2.29 0 0 1 20,8.04L13.94,18.67A2.22,2.22 0 0 1 9.85,18.11L8.42,12.37L4.42,8.56A2.29,2.29 0 0 1 6.01,4.61Z"/></symbol>
+  <symbol id="stories" viewBox="0 0 24 24"><path d="M12,3A9,9 0 0 1 21,12M19.1,17.5A9,9 0 0 1 12,21M8,20.1A9,9 0 0 1 3.4,14.6M3.2,10A9,9 0 0 1 8,3.9M12,7.2A4.8,4.8 0 1 1 12,16.8A4.8,4.8 0 1 1 12,7.2Z"/></symbol>
+  <symbol id="requests" viewBox="0 0 24 24"><path d="M9.5,4A3.8,3.8 0 1 1 9.5,11.6A3.8,3.8 0 1 1 9.5,4ZM2.8,20C2.8,16.7 5.6,14.6 9.5,14.6C13.4,14.6 16.2,16.7 16.2,20ZM19,8V13M16.5,10.5H21.5"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><path d="M10.8,3.8A7,7 0 1 1 10.8,17.8A7,7 0 1 1 10.8,3.8ZM16,16L20.5,20.5"/></symbol>
+  <symbol id="profile" viewBox="0 0 24 24"><path d="M12,3.8A4,4 0 1 1 12,11.8A4,4 0 1 1 12,3.8ZM4.5,20.2C4.5,16.8 7.6,14.8 12,14.8C16.4,14.8 19.5,16.8 19.5,20.2Z"/></symbol>
+  <!-- Made-up posts for the feed that goes away. -->
+  <symbol id="sunset" viewBox="0 0 320 300" preserveAspectRatio="xMidYMid slice"><path fill="#ff8a3d" d="M0 0H320V300H0z"/><path fill="#ffb347" d="M0 90H320V180H0z"/><circle cx="160" cy="168" r="62" fill="#fff0a8"/><path fill="#1d5a86" d="M0 180H320V300H0z"/><path fill="#ffd98a" d="M112 194H208V200H112zM126 212H194V218H126zM140 232H180V238H140z"/><path fill="#123a58" d="M0 262Q80 236 160 262T320 262V300H0z"/></symbol>
+  <symbol id="ramen" viewBox="0 0 320 300" preserveAspectRatio="xMidYMid slice"><path fill="#17a398" d="M0 0H320V300H0z"/><circle cx="160" cy="156" r="112" fill="#0d6d66"/><circle cx="160" cy="150" r="108" fill="#fff6e6"/><circle cx="160" cy="150" r="90" fill="#e8762d"/><path fill="none" stroke="#ffd36b" stroke-width="9" d="M92 176q34-40 68 0t68 0M98 200q31-36 62 0t62 0"/><circle cx="126" cy="122" r="30" fill="#fff"/><circle cx="126" cy="122" r="15" fill="#ffb01f"/><path fill="#2f7d3b" d="M178 92l52 20-14 34-50-18z"/></symbol>
+  <symbol id="peaks" viewBox="0 0 320 300" preserveAspectRatio="xMidYMid slice"><path fill="#7fd0f5" d="M0 0H320V300H0z"/><circle cx="250" cy="66" r="28" fill="#fff"/><path fill="#5a6fb0" d="M-20 300L110 80 240 300z"/><path fill="#fff" d="M110 80L78 134l20-8 14 14 14-14 18 6z"/><path fill="#34457d" d="M110 300L220 130 350 300z"/><path fill="#fff" d="M220 130l-24 37 16-4 10 12 10-12 14 4z"/><path fill="#2e8b57" d="M0 262Q90 226 180 260T320 250V300H0z"/></symbol>
+  <symbol id="city" viewBox="0 0 320 300" preserveAspectRatio="xMidYMid slice"><path fill="#2a1a5e" d="M0 0H320V300H0z"/><circle cx="238" cy="70" r="34" fill="#ff6f91"/><path fill="#140b33" d="M14 120H84V300H14zM100 70H170V300H100zM186 150H246V300H186zM258 104H312V300H258z"/><path fill="#ffd447" d="M28 138h14v14H28zM56 138h14v14H56zM28 172h14v14H28zM56 206h14v14H56zM116 92h14v14h-14zM142 92h14v14h-14zM116 128h14v14h-14zM142 164h14v14h-14zM116 200h14v14h-14zM200 170h12v12h-12zM222 170h12v12h-12zM200 204h12v12h-12zM272 124h12v12h-12zM272 160h12v12h-12zM290 196h12v12h-12z"/></symbol>
+  <symbol id="citrus" viewBox="0 0 320 300" preserveAspectRatio="xMidYMid slice"><path fill="#ffd23f" d="M0 0H320V300H0z"/><circle cx="160" cy="150" r="104" fill="#f3722c"/><circle cx="160" cy="150" r="92" fill="#ffe3b0"/><circle cx="160" cy="150" r="82" fill="#ff9f43"/><path stroke="#ffe3b0" stroke-width="8" d="M160 68V232M78 150H242M102 92L218 208M218 92L102 208"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M8 5.500V18.500L19 12z" fill="#fff" stroke="#fff"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M4 10.500L12 4L20 10.500V20H14.500V14.500H9.500V20H4z"/></symbol>
+  <symbol id="reels" viewBox="0 0 24 24"><path d="M7 4H17A3 3 0 0 1 20 7V17A3 3 0 0 1 17 20H7A3 3 0 0 1 4 17V7A3 3 0 0 1 7 4zM10 9V15L15 12z"/></symbol>
+  <symbol id="compass" viewBox="0 0 24 24"><path d="M12 3A9 9 0 1 1 12 21A9 9 0 1 1 12 3zM15.500 8.500L13.500 13.500L8.500 15.500L10.500 10.500z"/></symbol>
+  <symbol id="bell" viewBox="0 0 24 24"><path d="M12,3.2C8.4,3.2 5.9,5.9 5.9,9.3V12.4L4.3,15.6C4,16.3 4.4,17 5.2,17H18.8C19.6,17 20,16.3 19.7,15.6L18.1,12.4V9.3C18.1,5.9 15.6,3.2 12,3.2ZM9.4,17.4C9.4,19.2 10.4,20.6 12,20.6C13.600,20.6 14.6,19.2 14.6,17.4"/></symbol>
+  <!-- The drawing the app puts where the feed was, from guard.js. -->
+  <symbol id="skull" viewBox="0 0 96 96"><circle cx="48" cy="48" r="45"/><path d="M48 25C34.500 25 26 34 26 45.500C26 52 28.800 56.500 33 59.300V66A4.500 4.500 0 0 0 37.500 70.500H58.500A4.500 4.500 0 0 0 63 66V59.300C67.200 56.500 70 52 70 45.500C70 34 61.500 25 48 25ZM43 64.500V70M53 64.500V70M48 55.500V57.500"/><g fill="currentColor" stroke="none"><circle cx="39.500" cy="47" r="4.800"/><circle cx="56.500" cy="47" r="4.800"/></g></symbol>
+</svg>
+
+<div class="dock" data-dock inert>
+  <a class="name" href="#top">Direct</a>
+  <a class="button" href="direct.apk?v=11" download="Direct-1.6.1.apk" type="application/vnd.android.package-archive">Download</a>
+</div>
+
+<header class="hero" id="top">
+  <nav class="bar" aria-label="Main">
+    <a class="name" href="./">Direct</a>
+    <a class="bar-link" href="#install">How to install</a>
+  </nav>
+
+  <div class="offer">
+    <h1><span>Delete Instagram.</span> <span>Keep your people.</span></h1>
+    <p class="lead">Delete the app, not your account. Direct keeps your DMs, stories and follow requests. <span>No Reels, no feed.</span></p>
+    <a data-main class="button" href="direct.apk?v=11" download="Direct-1.6.1.apk" type="application/vnd.android.package-archive">Download for Android</a>
+    <p class="notice" data-notice role="status" hidden></p>
+    <p class="facts">Free. Version <span data-apk="version">1.6.1</span>, <span data-apk="size">1.4 MB</span>, Android 8 or newer.<br>Unofficial. Not affiliated with Instagram or Meta.</p>
+  </div>
+
+  <div class="stage">
+    <div data-nosnippet class="phone" data-play role="img" aria-label="A phone. A feed of suggested videos drops away, and a short list of messages from friends takes its place. The posts and chats are examples.">
+      <div class="screen">
+        <div class="status" aria-hidden="true"><span>10:24</span><i></i><svg viewBox="0 0 44 14"><path d="M1 11V13H3V11zM6 8V13H8V8zM11 5V13H13V5zM16 1V13H18V1z"/><rect x="25" y="2" width="16" height="10" rx="3"/><path d="M43.500 5V9"/></svg></div>
+        <p class="top">Messages</p>
+        <ul class="chats"><li class=new style="--i:0"><i style="--c:#8A3B5C">M</i><b>Maya</b><span>are you coming tonight?</span><time>2m</time></li><li class=new style="--i:1"><i style="--c:#3F6656">4B</i><b>Flat 4B</b><span>Sam: who has the spare key</span><time>18m</time></li><li style="--i:2"><i style="--c:#94602B">J</i><b>Jonas</b><span>You: see you at seven</span><time>1h</time></li><li style="--i:3"><i style="--c:#41597C">E</i><b>Elif</b><span>Sent you a reel</span><time>3h</time></li><li style="--i:4"><i style="--c:#6E4A3A">R</i><b>Ravi</b><span>haha yes exactly</span><time>5h</time></li><li style="--i:5"><i style="--c:#5B5F3A">S</i><b>Sunday football</b><span>Ana: we need one more</span><time>1d</time></li><li style="--i:6"><i style="--c:#7B3F3F">N</i><b>Noor</b><span>You: thank you!</span><time>1d</time></li></ul>
+        <div class="tabs"><span style="--i:0" class=on><svg><use href="#messages-on"/></svg>Messages<em>2</em></span><span style="--i:1"><svg><use href="#stories"/></svg>Stories</span><span style="--i:2"><svg><use href="#requests"/></svg>Requests</span><span style="--i:3"><svg><use href="#search"/></svg>Search</span><span style="--i:4"><svg><use href="#profile"/></svg>Profile</span></div>
+        <div class="feed"><div class="track"><div class="post"><p><i></i><b>fruit.hacks</b><span>Suggested for you</span></p><div class="clip"><svg class="scene"><use href="#citrus"/></svg><svg class="go"><use href="#play"/></svg></div><small>212K likes</small></div><div class="post"><p><i></i><b>night.drive</b><span>Suggested for you</span></p><div class="clip"><svg class="scene"><use href="#city"/></svg><svg class="go"><use href="#play"/></svg></div><small>1.1M likes</small></div><div class="post"><p><i></i><b>noodle.tok</b><span>Suggested for you</span></p><div class="clip"><svg class="scene"><use href="#ramen"/></svg><svg class="go"><use href="#play"/></svg></div><small>88K likes</small></div><div class="post"><p><i></i><b>peak.daily</b><span>Suggested for you</span></p><div class="clip"><svg class="scene"><use href="#peaks"/></svg><svg class="go"><use href="#play"/></svg></div><small>340K likes</small></div><div class="post"><p><i></i><b>golden.hour</b><span>Suggested for you</span></p><div class="clip"><svg class="scene"><use href="#sunset"/></svg><svg class="go"><use href="#play"/></svg></div><small>2.4M likes</small></div></div><div class="tabs feedbar"><span style="--i:0"><svg><use href="#home"/></svg>Home</span><span style="--i:1"><svg><use href="#reels"/></svg>Reels</span><span style="--i:2"><svg><use href="#compass"/></svg>Explore</span><span style="--i:3"><svg><use href="#bell"/></svg>Activity</span><span style="--i:4"><svg><use href="#profile"/></svg>Profile</span></div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="tour wrap" aria-labelledby="stays">
+    <div class="stays">
+      <h2 id="stays">What stays: DMs, stories, friends</h2>
+      <ul><li class=on><button type="button" data-show="messages" aria-pressed="true">Messages</button><p>Read, reply, react, send photos. Group chats too.</p></li><li><button type="button" data-show="stories" aria-pressed="false">Stories</button><p>Watch your friends’ stories and reply to them. Nothing sits below.</p></li><li><button type="button" data-show="requests" aria-pressed="false">Requests</button><p>Accept or decline new followers.</p></li><li><button type="button" data-show="search" aria-pressed="false">Search</button><p>Find a person by name.</p></li><li><button type="button" data-show="profile" aria-pressed="false">Profile</button><p>Yours, and your friends’.</p></li></ul>
+    </div>
+    <div class="stage">
+      <div data-nosnippet class="phone">
+        <div class="screen">
+          <div class="status" aria-hidden="true"><span>10:24</span><i></i><svg viewBox="0 0 44 14"><path d="M1 11V13H3V11zM6 8V13H8V8zM11 5V13H13V5zM16 1V13H18V1z"/><rect x="25" y="2" width="16" height="10" rx="3"/><path d="M43.500 5V9"/></svg></div>
+          <div class="panel" data-panel="messages"><p class="top">Messages</p><ul class="chats"><li class=new style="--i:0"><i style="--c:#8A3B5C">M</i><b>Maya</b><span>are you coming tonight?</span><time>2m</time></li><li class=new style="--i:1"><i style="--c:#3F6656">4B</i><b>Flat 4B</b><span>Sam: who has the spare key</span><time>18m</time></li><li style="--i:2"><i style="--c:#94602B">J</i><b>Jonas</b><span>You: see you at seven</span><time>1h</time></li><li style="--i:3"><i style="--c:#41597C">E</i><b>Elif</b><span>Sent you a reel</span><time>3h</time></li><li style="--i:4"><i style="--c:#6E4A3A">R</i><b>Ravi</b><span>haha yes exactly</span><time>5h</time></li><li style="--i:5"><i style="--c:#5B5F3A">S</i><b>Sunday football</b><span>Ana: we need one more</span><time>1d</time></li><li style="--i:6"><i style="--c:#7B3F3F">N</i><b>Noor</b><span>You: thank you!</span><time>1d</time></li></ul></div><div class="panel" data-panel="stories" hidden><p class="top">Stories</p><ul class="rings"><li><i style="--c:#8A3B5C">M</i>Maya</li><li><i style="--c:#41597C">E</i>Elif</li><li><i style="--c:#6E4A3A">R</i>Ravi</li><li><i style="--c:#7B3F3F">N</i>Noor</li></ul><div class="dead"><svg><use href="#skull"/></svg><b>The feed is dead</b><span>Your friends’ stories are up top.</span></div></div><div class="panel" data-panel="requests" hidden><p class="top">Requests</p><ul class="chats asks"><li><i style="--c:#3F6656">T</i><b>Tomás</b><span>wants to follow you</span><div class="ask"><em>Confirm</em><em>Delete</em></div></li><li><i style="--c:#94602B">L</i><b>Lena</b><span>wants to follow you</span><div class="ask"><em>Confirm</em><em>Delete</em></div></li><li><i style="--c:#41597C">K</i><b>Kofi</b><span>wants to follow you</span><div class="ask"><em>Confirm</em><em>Delete</em></div></li></ul></div><div class="panel" data-panel="search" hidden><p class="field"><svg><use href="#search"/></svg>Search</p><p class="sub">Recent</p><ul class="chats"><li><i style="--c:#7B3F3F">N</i><b>Noor</b><span>noor.draws</span></li><li><i style="--c:#94602B">J</i><b>Jonas</b><span>jonas_k</span></li><li><i style="--c:#5B5F3A">A</i><b>Ana</b><span>ana.runs</span></li></ul></div><div class="panel" data-panel="profile" hidden><p class="top me">you</p><div class="card"><i style="--c:#D92B6E">Y</i><dl><div><dt>posts</dt><dd>24</dd></div><div><dt>followers</dt><dd>183</dd></div><div><dt>following</dt><dd>201</dd></div></dl></div><div class="ask wide"><em>Edit profile</em><em>Share profile</em></div><div class="grid"><svg class="scene"><use href="#peaks"/></svg><svg class="scene"><use href="#ramen"/></svg><svg class="scene"><use href="#sunset"/></svg><svg class="scene"><use href="#citrus"/></svg><svg class="scene"><use href="#city"/></svg><svg class="scene"><use href="#peaks"/></svg></div></div>
+          <div class="tabs" role="group" aria-label="Tabs in Direct"><button type="button" data-show="messages" aria-pressed="true"><svg><use href="#messages"/></svg>Messages<em aria-hidden=true>2</em></button><button type="button" data-show="stories" aria-pressed="false"><svg><use href="#stories"/></svg>Stories</button><button type="button" data-show="requests" aria-pressed="false"><svg><use href="#requests"/></svg>Requests</button><button type="button" data-show="search" aria-pressed="false"><svg><use href="#search"/></svg>Search</button><button type="button" data-show="profile" aria-pressed="false"><svg><use href="#profile"/></svg>Profile</button></div>
+        </div>
+      </div>
+      <p class="hint">Tap the tabs. The people are examples.</p>
+    </div>
+    <div class="goes">
+      <h2>What goes: the endless scrolling</h2>
+      <ul>
+        <li><s>Reels</s></li>
+        <li><s>Home feed</s></li>
+        <li><s>Explore</s></li>
+        <li><s>Suggested posts</s></li>
+      </ul>
+      <p>When a friend sends you a reel, that one still opens. Nothing plays after it.</p>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="block">
+    <div class="wrap">
+      <div class="stage">
+        <div data-nosnippet class="phone" role="img" aria-label="The screen Direct slides over Instagram. It says: Instagram is blocked. Your messages are in Direct. The buttons are Open Direct and Close.">
+          <div class="screen">
+            <div class="under"><div class="post"><p><i></i><b>noodle.tok</b><span>Suggested for you</span></p><div class="clip"><svg class="scene"><use href="#ramen"/></svg><svg class="go"><use href="#play"/></svg></div><small>88K likes</small></div><div class="post"><p><i></i><b>golden.hour</b><span>Suggested for you</span></p><div class="clip"><svg class="scene"><use href="#sunset"/></svg><svg class="go"><use href="#play"/></svg></div><small>2.4M likes</small></div></div>
+            <div class="cover">
+              <p class="blocked-title">Instagram is blocked</p>
+              <p class="blocked-body">Your messages are in Direct.<br>To unblock Instagram, open the menu on your profile in Direct.</p>
+              <span class="blue">Open Direct</span>
+              <span class="quiet">Close</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="words">
+        <h2 id="block">Not ready to delete it? Block it.</h2>
+        <p>Turn on the block in Direct’s settings, and this screen covers Instagram whenever it opens. You can undo it at any time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="privacy" aria-labelledby="privacy">
+    <div class="wrap">
+      <h2 id="privacy">Your password stays with Instagram.</h2>
+      <dl>
+        <div><dt>Your password</dt><dd>You type it on Instagram’s own page. Direct never reads it.</dd></div>
+        <div><dt>Your login</dt><dd>Kept on your phone and left out of backups.</dd></div>
+        <div><dt>Our server</dt><dd>There isn’t one.</dd></div>
+        <div><dt>Analytics</dt><dd>None.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="install wrap" id="install" aria-labelledby="install-title">
+    <div class="install-head">
+      <div>
+        <h2 id="install-title">Install the APK on Android</h2>
+        <p>Direct isn’t on Google Play, so Android asks you to confirm a few things.</p>
+      </div>
+      <div>
+        <a class="button" href="direct.apk?v=11" download="Direct-1.6.1.apk" type="application/vnd.android.package-archive">Download for Android</a>
+        <p class="desktop">On a computer? Open this page on your phone.</p>
+      </div>
+    </div>
+    <ol>
+      <li>
+        <div class="shot" role="img" aria-label="The browser says: File might be harmful. Do you want to download it anyway? The button to choose is Download anyway.">
+          <div class="dialog"><b>File might be harmful</b><p>Do you want to download <span class="file">“Direct-<span data-apk="version">1.6.1</span>.apk”</span> anyway?</p><div class="choices"><span>Cancel</span><em>Download anyway</em></div></div>
+        </div>
+        <h3>Download the file</h3><p>Browsers say this about any app from outside a store. Tap “Download anyway”.</p>
+      </li>
+      <li>
+        <div class="shot" role="img" aria-label="A setting called Allow from this source, switched on. Below it, Android asks: Do you want to install this app? The button to choose is Install.">
+          <div class="dialog row"><span>Allow from this source</span><i></i></div>
+          <div class="dialog"><b>Direct</b><p>Do you want to install this app?</p><div class="choices"><span>Cancel</span><em>Install</em></div></div>
+        </div>
+        <h3>Open it and allow the install</h3><p>The first time, Android sends you to Settings to allow your browser. Go back and tap “Install”.</p>
+      </li>
+      <li>
+        <div class="shot" role="img" aria-label="Direct’s first screen, with the button Log in with Instagram.">
+          <div class="dialog first"><b>Direct</b><p>Your Instagram messages, stories and follow requests. No Reels, no feed.</p><span class="blue">Log in with Instagram</span></div>
+        </div>
+        <h3>Log in</h3><p>Open Direct and log in on Instagram’s page. Your messages come up first.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="questions wrap" aria-labelledby="questions">
+    <h2 id="questions">Questions</h2>
+    <div>
+      <details><summary>Should I delete my Instagram account?</summary><p>No. Keep your account and delete only the Instagram app. Direct needs your account to show your messages. If you delete the account, you lose them.</p></details>
+      <details><summary>Can I use Instagram without Reels on Android?</summary><p>Yes. Direct opens Instagram’s own website and leaves out Reels, the home feed and Explore. Your DMs, friends’ stories, follow requests and profiles stay.</p></details>
+      <details><summary>Is this Meta’s Direct app?</summary><p>No. Meta is testing its own messaging app, also called Direct, in Türkiye and Thailand. This is a separate, unofficial app.</p></details>
+      <details><summary>Can Instagram act against my account?</summary><p>Direct shows Instagram’s own website, as a browser does. That is the lowest-risk way to build an app like this, but Instagram doesn’t endorse it, so some risk remains.</p></details>
+      <details><summary>Why isn’t it on Google Play?</summary><p>Google Play doesn’t accept apps that mainly show another company’s website without that company’s permission.</p></details>
+      <details><summary>Do I get notifications?</summary><p>Yes, if you turn them on. Direct then stays connected in the background, which uses some battery, and friends may see you as active.</p></details>
+      <details><summary>How do I update?</summary><p>Download the newest version from this page and install it over the old one. You stay logged in.</p></details>
+      <details><summary>What if it won’t install?</summary><p>Check that your phone has Android 8 or newer. In Brazil, Indonesia, Singapore and Thailand, Android has extra checks for apps from outside a store and may stop the install.</p></details>
+      <details><summary>How do I check the file?</summary><p>Compare its SHA-256 checksum with this one:</p><code data-apk="sha">963a5c392b3e213befc95fb6116440b5fa6457c8f1363a3e8c734e753912079b</code></details>
+    </div>
+  </section>
+</main>
+
+<footer class="closing">
+  <div class="wrap">
+    <h2>Open it.<br>Answer.<br>Leave.</h2>
+    <div>
+      <a class="button" href="direct.apk?v=11" download="Direct-1.6.1.apk" type="application/vnd.android.package-archive">Download for Android</a>
+      <p class="facts">Free. Version <span data-apk="version">1.6.1</span>, <span data-apk="size">1.4 MB</span>, Android 8 or newer.</p>
+    </div>
+    <p class="legal">Direct is an unofficial app. It is not affiliated with, endorsed by or sponsored by Instagram or Meta. Instagram is a trademark of Meta Platforms, Inc.</p>
+  </div>
+</footer>
+</body>
+</html>
