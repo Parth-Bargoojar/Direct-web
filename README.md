@@ -6,7 +6,7 @@ Direct is a small, unofficial Android app that keeps your Instagram DMs, stories
 
 ![The Direct website, with a phone showing a short list of messages](.github/preview.png)
 
-**[Download the APK](https://github.com/Parth-Bargoojar/Direct-web/raw/main/direct.apk)** (free, Android 8 or newer)
+**[Visit the website](https://getdirect.vercel.app/)** or **[download the APK](https://getdirect.vercel.app/direct.apk)** (free, Android 8 or newer)
 
 > Delete only the Instagram app, not your account. Direct needs your account to show your messages.
 
@@ -55,7 +55,9 @@ Then open `http://localhost:4173`.
 | `index.html`, `style.css`, `script.js` | The website |
 | `direct.apk` | The app |
 | `404.html` | The "page not found" page |
-| `_headers` | Download settings for Cloudflare Pages or Netlify |
+| `share.png` | The picture shown when someone shares the link |
+| `robots.txt`, `sitemap.xml` | Files for search engines |
+| `_headers` | Download settings for Cloudflare Pages or Netlify. Vercel doesn't need it |
 | `fonts/` | Figtree, under the [SIL Open Font License](fonts/OFL.txt) |
 
 ---
