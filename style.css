@@ -325,6 +325,7 @@ h1 span { display: block; }
 /* Privacy */
 .privacy { background: var(--plum); color: #fbeaf1; }
 .privacy .wrap { padding-block: calc(var(--gap) + 5rem) var(--gap); }
+.lock + .privacy .wrap { padding-top: var(--gap); }
 .privacy h2 { max-width: 13ch; font-size: clamp(2.5rem, 1.3rem + 5.4vw, 6rem); line-height: 1; letter-spacing: -.025em; }
 .privacy dl { margin-top: clamp(3rem, 6vw, 5rem); }
 .privacy dl div { display: grid; grid-template-columns: 1fr 2fr; gap: .25rem 2rem; padding-block: 1.25rem; border-top: 1px solid #ffffff2e; font-size: clamp(1.1875rem, 1rem + .7vw, 1.5rem); line-height: 1.4; }
@@ -370,6 +371,12 @@ code { display: block; padding-bottom: 1.25rem; font-size: .9375rem; overflow-wr
 .closing .facts { margin-top: 1rem; }
 .legal { grid-column: 1 / -1; max-width: 68ch; margin-top: 2rem; font-size: .9375rem; }
 
+/* Lock timer. The phone of the block reaches into its top. */
+.lock { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2.5rem clamp(2.5rem, 7vw, 7rem); padding-block: calc(var(--gap) + 5rem) var(--gap); }
+.lock div p { max-width: 44ch; margin-top: 1.25rem; }
+.lock .timer { color: var(--soft); text-align: center; }
+.timer b { display: block; color: var(--mark); font-size: clamp(5rem, 14vw, 12rem); font-weight: 600; line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+
 @media (max-width: 64rem) {
   .tour { grid-template-columns: minmax(0, 1fr) auto; }
   .goes { grid-column: 1 / -1; }
@@ -394,6 +401,8 @@ code { display: block; padding-bottom: 1.25rem; font-size: .9375rem; overflow-wr
   .block .wrap { gap: 0; justify-items: center; }
   .block .stage { grid-row: 2; margin: 0 0 -5rem; }
   .words { padding-block: 4.5rem 2.5rem; justify-self: start; }
+  .lock { grid-template-columns: minmax(0, 1fr); }
+  .lock .timer { text-align: start; }
   .block .phone { padding-top: calc(10 * var(--u)); border-radius: calc(54 * var(--u)); }
   .block .screen { border-radius: calc(44 * var(--u)); }
   .privacy dl div { grid-template-columns: minmax(0, 1fr); }
